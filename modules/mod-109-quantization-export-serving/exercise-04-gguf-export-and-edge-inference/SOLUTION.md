@@ -319,7 +319,7 @@ Grade on five dimensions, 2 points each, 10 total.
 - `llama.cpp` quantization documentation (K-quants layout, per-block scales). <https://github.com/ggerganov/llama.cpp/blob/master/docs/quantize.md>
 - Hugging Face Transformers — tokenizer chat-template semantics; the template that ships in the GGUF comes from `tokenizer.chat_template`. <https://huggingface.co/docs/transformers/chat_templating>
 - EleutherAI `lm-evaluation-harness` — `openai-chat-completions` runner used against `llama-server`. <https://github.com/EleutherAI/lm-evaluation-harness>
-- Ollama Modelfile reference — downstream deployment surface for GGUF files; pin `FROM` to a sha256. <https://github.com/ollama/ollama/blob/main/docs/modelfile.md>
+- Ollama Modelfile reference — downstream deployment surface for GGUF files; pin `FROM` to a sha256. <http://web.archive.org/web/20251026174525/https://github.com/ollama/ollama/blob/main/docs/modelfile.md>
 - NIST AI Risk Management Framework — *Manage 2.1* (performance monitoring across deployment environments) applies directly to the per-platform throughput matrix. <https://www.nist.gov/itl/ai-risk-management-framework>
 - OWASP Machine Learning Security Top 10 — *ML06 AI Supply Chain Vulnerabilities*: pinning the `llama.cpp` commit, recording the GGUF sha256, and embedding `general.description` is the supply-chain control for edge artifacts. <https://owasp.org/www-project-machine-learning-security-top-10/>
 - MITRE ATLAS — technique catalog; edge-deployed models are exposed to *Access ML Model* and *Reconstruct ML Model* techniques (device compromise, model-file extraction) that should be covered in the risk section. <https://atlas.mitre.org/>
