@@ -2,7 +2,7 @@
 
 ML Engineering Curriculum · Level 30 · [learning](https://github.com/ml-engineering-curriculum/fine-tuning-engineer-learning) · [solutions](https://github.com/ml-engineering-curriculum/fine-tuning-engineer-solutions)
 
-_Generated 2026-11-29 by `aicg org completeness`._
+_Generated 2026-12-06 by `aicg org completeness`._
 
 **Overall: 97%**
 
@@ -16,12 +16,12 @@ _Generated 2026-11-29 by `aicg org completeness`._
 | Module | Status | Words | Chapters | Exercises | Quiz | Solutions |
 |---|---|---|---|---|---|---|
 | `mod-101-post-training-foundations` | ✅ Complete | 18,636 | 4 | 4 | — | 4/4 |
-| `mod-102-sft-dataset-engineering` | ✅ Complete | 27,562 | 7 | 5 | — | 5/5 |
-| `mod-103-supervised-fine-tuning` | ✅ Complete | 21,544 | 6 | 5 | — | 5/5 |
-| `mod-104-peft-lora-qlora` | ✅ Complete | 18,544 | 5 | 4 | — | 4/4 |
-| `mod-105-preference-optimization` | ✅ Complete | 32,584 | 7 | 5 | — | 5/5 |
-| `mod-106-safety-alignment-tuning` | ✅ Complete | 34,714 | 6 | 4 | — | 4/4 |
-| `mod-107-distributed-fine-tuning` | ✅ Complete | 31,854 | 7 | 4 | — | 4/4 |
+| `mod-102-sft-dataset-engineering` | ✅ Complete | 27,669 | 7 | 5 | — | 5/5 |
+| `mod-103-supervised-fine-tuning` | ✅ Complete | 29,861 | 6 | 5 | — | 5/5 |
+| `mod-104-peft-lora-qlora` | ✅ Complete | 29,595 | 5 | 4 | — | 4/4 |
+| `mod-105-preference-optimization` | ✅ Complete | 44,753 | 7 | 5 | — | 5/5 |
+| `mod-106-safety-alignment-tuning` | ✅ Complete | 49,349 | 6 | 4 | — | 4/4 |
+| `mod-107-distributed-fine-tuning` | ✅ Complete | 46,836 | 7 | 4 | — | 4/4 |
 | `mod-108-evaluating-fine-tuned-models` | ✅ Complete | 32,949 | 7 | 5 | — | 5/5 |
 | `mod-109-quantization-export-serving` | ✅ Complete | 33,369 | 7 | 4 | — | 4/4 |
 | `mod-110-managed-fine-tuning-apis` | ✅ Complete | 32,645 | 7 | 3 | — | 0/3 |
