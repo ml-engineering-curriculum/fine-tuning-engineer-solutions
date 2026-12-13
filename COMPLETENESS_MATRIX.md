@@ -2,7 +2,7 @@
 
 ML Engineering Curriculum · Level 30 · [learning](https://github.com/ml-engineering-curriculum/fine-tuning-engineer-learning) · [solutions](https://github.com/ml-engineering-curriculum/fine-tuning-engineer-solutions)
 
-_Generated 2026-12-06 by `aicg org completeness`._
+_Generated 2026-12-13 by `aicg org completeness`._
 
 **Overall: 97%**
 
@@ -22,10 +22,10 @@ _Generated 2026-12-06 by `aicg org completeness`._
 | `mod-105-preference-optimization` | ✅ Complete | 44,753 | 7 | 5 | — | 5/5 |
 | `mod-106-safety-alignment-tuning` | ✅ Complete | 49,349 | 6 | 4 | — | 4/4 |
 | `mod-107-distributed-fine-tuning` | ✅ Complete | 46,836 | 7 | 4 | — | 4/4 |
-| `mod-108-evaluating-fine-tuned-models` | ✅ Complete | 32,949 | 7 | 5 | — | 5/5 |
-| `mod-109-quantization-export-serving` | ✅ Complete | 33,369 | 7 | 4 | — | 4/4 |
-| `mod-110-managed-fine-tuning-apis` | ✅ Complete | 32,645 | 7 | 3 | — | 0/3 |
-| `mod-111-post-training-systems-design` | ✅ Complete | 36,463 | 7 | 4 | — | 4/4 |
+| `mod-108-evaluating-fine-tuned-models` | ✅ Complete | 49,877 | 7 | 5 | — | 5/5 |
+| `mod-109-quantization-export-serving` | ✅ Complete | 46,172 | 7 | 4 | — | 4/4 |
+| `mod-110-managed-fine-tuning-apis` | ✅ Complete | 47,139 | 7 | 3 | — | 0/3 |
+| `mod-111-post-training-systems-design` | ✅ Complete | 51,913 | 7 | 4 | — | 4/4 |
 
 ## How this is calculated
 
